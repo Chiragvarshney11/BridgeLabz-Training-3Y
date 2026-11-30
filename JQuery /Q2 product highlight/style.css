@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f3f5f8; padding: 25px; }
+.container { max-width: 900px; margin: auto; }
+.products { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; }
+.product { background: white; padding: 18px; border: 1px solid #ddd; border-radius: 10px; cursor: pointer; }
+.product.selected { outline: 3px solid #426da8; background: #eaf2ff; }
+.product[data-discount="yes"] { border-bottom: 4px solid #22a06b; }
+.favorite { float: right; font-size: 24px; color: #d33; }
+.favorite.selected { color: red; font-weight: bold; }
+.details { display: none; color: #555; }
